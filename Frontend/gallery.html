@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Photo Gallery | Johnson School</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .gallery-card {
+      background: var(--white);
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: transform 0.3s;
+    }
+    .gallery-card:hover {
+      transform: translateY(-5px);
+    }
+    .gallery-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+    .gallery-caption {
+      padding: 15px;
+    }
+    .gallery-caption h4 {
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+    .gallery-caption span {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="top-bar">
+    <div class="container">
+      <div>📞 +91-9876543210 | ✉️ info@johnsonschool.edu.in</div>
+      <div class="top-links">
+        <a href="disclosure.html">Mandatory Disclosure</a>
+        <a href="admin/login.html">Admin Login</a>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo">
+        <div class="logo-circle">JS</div>
+        <div class="logo-text">
+          <h1>JOHNSON SCHOOL</h1>
+          <span>Affiliated to CBSE | Shaping Future Leaders</span>
+        </div>
+      </a>
+      <div class="menu-toggle" id="menuToggle">☰</div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="academics.html">Academics</a></li>
+        <li><a href="disclosure.html">Disclosure</a></li>
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="admissions.html" class="btn-primary">Apply Now</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="hero" style="padding: 50px 0;">
+    <div class="container">
+      <h2>Campus & Events Gallery</h2>
+      <p>Glimpses of learning, celebrations, sports, and student achievements at Johnson School</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid-3">
+        
+        <div class="gallery-card">
+          <img src="https://unsplash.com" alt="Smart Classroom" />
+          <div class="gallery-caption">
+            <h4>Interactive Smart Classrooms</h4>
+            <span>Modern digital learning sessions</span>
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="https://unsplash.com" alt="Science Lab" />
+          <div class="gallery-caption">
+            <h4>Science & Innovation Lab</h4>
+            <span>Hands-on practical experiments</span>
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="https://unsplash.com" alt="School Library" />
+          <div class="gallery-caption">
+            <h4>Central Digital Library</h4>
+            <span>Peaceful reading & research space</span>
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="https://unsplash.com" alt="Sports Day" />
+          <div class="gallery-caption">
+            <h4>Annual Sports Meet</h4>
+            <span>Track events & team championships</span>
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="https://unsplash.com" alt="Cultural Fest" />
+          <div class="gallery-caption">
+            <h4>Annual Cultural Celebration</h4>
+            <span>Music, drama, and art performances</span>
+          </div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="https://unsplash.com" alt="Computer Lab" />
+          <div class="gallery-caption">
+            <h4>Computer & Coding Lab</h4>
+            <span>Programming & AI workshops for students</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <h4>Johnson School</h4>
+        <p>Nurturing young minds with knowledge, discipline, and compassion.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="academics.html">Academics</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="disclosure.html">Mandatory Public Disclosure</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Us</h4>
+        <p>📍 Main Campus Road, City, State - 000000</p>
+        <p>📞 +91-9876543210</p>
+        <p>✉️ admissions@johnsonschool.edu.in</p>
+      </div>
+    </div>
+    <div class="copyright">© 2026 Johnson School. All Rights Reserved.</div>
+  </footer>
+
+  <script src="javaScript/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Johnson School</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="top-bar">
+    <div class="container">
+      <div>📞 +91-9876543210 | ✉️ info@johnsonschool.edu.in</div>
+      <div class="top-links">
+        <a href="disclosure.html">Mandatory Disclosure</a>
+        <a href="admin/login.html">Admin Login</a>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo">
+        <div class="logo-circle">JS</div>
+        <div class="logo-text">
+          <h1>JOHNSON SCHOOL</h1>
+          <span>Affiliated to CBSE | Shaping Future Leaders</span>
+        </div>
+      </a>
+      <div class="menu-toggle" id="menuToggle">☰</div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="academics.html">Academics</a></li>
+        <li><a href="disclosure.html">Disclosure</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="admissions.html" class="btn-primary">Apply Now</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="hero" style="padding: 50px 0;">
+    <div class="container">
+      <h2>Get in Touch</h2>
+      <p>We are here to answer your queries regarding admissions, academics, and campus visits</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid-2" style="align-items: start;">
+      
+      <!-- CONTACT INFORMATION -->
+      <div>
+        <div class="card" style="margin-bottom: 25px;">
+          <h3>🏫 Campus Address & Office Hours</h3>
+          <p style="margin-top: 12px;"><strong>Address:</strong> Main Campus Road, Near City Center, State - 000000</p>
+          <p style="margin-top: 8px;"><strong>Admission Helpline:</strong> +91-9876543210</p>
+          <p style="margin-top: 8px;"><strong>Office Landline:</strong> 0135-265XXXX</p>
+          <p style="margin-top: 8px;"><strong>Email:</strong> info@johnsonschool.edu.in</p>
+          <p style="margin-top: 8px;"><strong>Visiting Hours:</strong> Monday – Saturday (9:00 AM to 3:00 PM)</p>
+        </div>
+
+        <!-- EMBEDDED GOOGLE MAP -->
+        <div class="card" style="padding: 10px;">
+          <iframe 
+            src="https://google.com" 
+            width="100%" height="240" style="border:0; border-radius: 6px;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+
+      <!-- GENERAL ENQUIRY FORM -->
+      <div class="card">
+        <h3>✉️ Send Us a Message</h3>
+        <form id="contactForm" style="margin-top: 15px;">
+          <div class="form-group">
+            <label>Your Name *</label>
+            <input type="text" id="contactName" required placeholder="Enter your full name" />
+          </div>
+          <div class="form-group">
+            <label>Phone Number *</label>
+            <input type="tel" id="contactPhone" required placeholder="Enter 10-digit mobile number" />
+          </div>
+          <div class="form-group">
+            <label>Email Address *</label>
+            <input type="email" id="contactEmail" required placeholder="Enter your email" />
+          </div>
+          <div class="form-group">
+            <label>Subject *</label>
+            <input type="text" id="contactSubject" required placeholder="e.g. Fee Structure / Transport / General Query" />
+          </div>
+          <div class="form-group">
+            <label>Message *</label>
+            <textarea id="contactMessage" rows="4" required placeholder="Write your message here..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary" style="width: 100%;">Send Message</button>
+        </form>
+        <div id="contactStatus" style="margin-top: 12px; font-weight: bold;"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <h4>Johnson School</h4>
+        <p>Nurturing young minds with knowledge, discipline, and compassion.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="academics.html">Academics</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="disclosure.html">Mandatory Public Disclosure</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Us</h4>
+        <p>📍 Main Campus Road, City, State - 000000</p>
+        <p>📞 +91-9876543210</p>
+        <p>✉️ admissions@johnsonschool.edu.in</p>
+      </div>
+    </div>
+    <div class="copyright">© 2026 Johnson School. All Rights Reserved.</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const status = document.getElementById('contactStatus');
+      status.style.color = 'green';
+      status.innerText = '✅ Thank you! Your message has been received. Our office will respond shortly.';
+      this.reset();
+    });
+  </script>
+</body>
+</html>

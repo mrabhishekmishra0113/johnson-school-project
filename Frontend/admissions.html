@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admissions 2026–27 | Johnson School</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="top-bar">
+    <div class="container">
+      <div>📞 +91-9876543210 | ✉️ info@johnsonschool.edu.in</div>
+      <div class="top-links">
+        <a href="disclosure.html">Mandatory Disclosure</a>
+        <a href="admin/login.html">Admin Login</a>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo">
+        <div class="logo-circle">JS</div>
+        <div class="logo-text">
+          <h1>JOHNSON SCHOOL</h1>
+          <span>Affiliated to CBSE | Shaping Future Leaders</span>
+        </div>
+      </a>
+      <div class="menu-toggle" id="menuToggle">☰</div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="academics.html">Academics</a></li>
+        <li><a href="disclosure.html">Disclosure</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="admissions.html" class="btn-primary active">Apply Now</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="hero" style="padding: 55px 0;">
+    <div class="container">
+      <h2>Admissions Open (2026–27)</h2>
+      <p>Apply online for Nursery to Class XI or track your submitted application</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid-2" style="align-items: start;">
+      
+      <!-- ONLINE ADMISSION ENQUIRY FORM -->
+      <div class="card">
+        <h3>📝 Online Admission Registration</h3>
+        <p style="color: var(--text-muted); margin-bottom: 18px; font-size: 0.9rem;">
+          Fill out the details below. Our admission counselor will contact you within 24 hours.
+        </p>
+
+        <form id="admissionForm">
+          <div class="form-group">
+            <label>Student's Full Name *</label>
+            <input type="text" id="studentName" required placeholder="Enter student's full name" />
+          </div>
+
+          <div class="form-group">
+            <label>Date of Birth *</label>
+            <input type="date" id="dob" required />
+          </div>
+
+          <div class="form-group">
+            <label>Applying for Grade / Class *</label>
+            <select id="grade" required>
+              <option value="">-- Select Class --</option>
+              <option value="Nursery">Nursery</option>
+              <option value="LKG">LKG</option>
+              <option value="UKG">UKG</option>
+              <option value="Class 1">Class I</option>
+              <option value="Class 2">Class II</option>
+              <option value="Class 3">Class III</option>
+              <option value="Class 4">Class IV</option>
+              <option value="Class 5">Class V</option>
+              <option value="Class 6">Class VI</option>
+              <option value="Class 7">Class VII</option>
+              <option value="Class 8">Class VIII</option>
+              <option value="Class 9">Class IX</option>
+              <option value="Class 10">Class X</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Parent / Guardian Name *</label>
+            <input type="text" id="parentName" required placeholder="Father's or Mother's name" />
+          </div>
+
+          <div class="form-group">
+            <label>Mobile Number (10 Digits) *</label>
+            <input type="tel" id="phone" pattern="[0-9]{10}" required placeholder="e.g. 9876543210" />
+          </div>
+
+          <div class="form-group">
+            <label>Email Address *</label>
+            <input type="email" id="email" required placeholder="parent@example.com" />
+          </div>
+
+          <div class="form-group">
+            <label>Previous School Name (If applicable)</label>
+            <input type="text" id="prevSchool" placeholder="Optional" />
+          </div>
+
+          <button type="submit" class="btn-primary" style="width: 100%;">Submit Application</button>
+        </form>
+
+        <div id="admissionResponse" style="margin-top: 15px; font-weight: bold;"></div>
+      </div>
+
+      <!-- RIGHT COLUMN: GUIDELINES & STATUS TRACKER -->
+      <div>
+        <!-- APPLICATION TRACKER -->
+        <div class="card" style="margin-bottom: 25px; border-top-color: var(--secondary);">
+          <h3>🔍 Track Application Status</h3>
+          <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 12px;">
+            Enter your Registration ID (e.g., <strong>JS2026-101</strong>) to check status.
+          </p>
+          <div style="display: flex; gap: 10px;">
+            <input type="text" id="trackIdInput" placeholder="Enter Registration ID" style="flex: 1; padding: 10px; border: 1px solid #cbd5e1; border-radius: 6px;" />
+            <button type="button" id="trackBtn" class="btn-primary">Check</button>
+          </div>
+          <div id="trackResult" style="margin-top: 12px; font-size: 0.95rem;"></div>
+        </div>
+
+        <!-- REQUIRED DOCUMENTS LIST -->
+        <div class="card">
+          <h3>📂 Documents Required at Admission</h3>
+          <ul style="margin-left: 20px; margin-top: 10px; line-height: 1.9;">
+            <li>Copy of Municipal Birth Certificate</li>
+            <li>Transfer Certificate (TC) from previous school (Class II onwards)</li>
+            <li>Previous Class Report Card / Marksheet</li>
+            <li>Aadhaar Card copy of Student and Parents</li>
+            <li>4 Passport-size photographs of the Student</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <h4>Johnson School</h4>
+        <p>Nurturing young minds with knowledge, discipline, and compassion.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="academics.html">Academics</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="disclosure.html">Mandatory Public Disclosure</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Us</h4>
+        <p>📍 Main Campus Road, City, State - 000000</p>
+        <p>📞 +91-9876543210</p>
+        <p>✉️ admissions@johnsonschool.edu.in</p>
+      </div>
+    </div>
+    <div class="copyright">© 2026 Johnson School. All Rights Reserved.</div>
+  </footer>
+
+  <script src="javaScript/main.js"></script>
+  <script src="javaScript/admission.js"></script>
+</body>
+</html>

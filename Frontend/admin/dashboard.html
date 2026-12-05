@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard | Johnson School</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body style="background: var(--light-bg);">
+
+  <!-- ADMIN HEADER -->
+  <header>
+    <div class="container navbar">
+      <a href="../index.html" class="logo">
+        <div class="logo-circle">JS</div>
+        <div class="logo-text">
+          <h1>JOHNSON SCHOOL</h1>
+          <span>Admin Control Panel</span>
+        </div>
+      </a>
+      <div style="display: flex; gap: 15px; align-items: center;">
+        <a href="../index.html" target="_blank" style="color: var(--primary); font-weight: 600;">View Website ↗</a>
+        <button id="logoutBtn" class="btn-primary" style="background: #dc2626;">Logout</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="section" style="padding-top: 35px;">
+    <div class="container">
+      
+      <!-- 1. PUBLISH NEW NOTICE -->
+      <div class="card" style="margin-bottom: 35px;">
+        <h3>📢 Publish New Notice / Circular</h3>
+        <form id="noticeForm" style="margin-top: 15px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; align-items: end;">
+          <div class="form-group" style="margin-bottom: 0;">
+            <label>Notice Title *</label>
+            <input type="text" id="noticeTitle" required placeholder="e.g. Winter Vacation Circular" />
+          </div>
+          <div class="form-group" style="margin-bottom: 0;">
+            <label>PDF / Document Link (Optional)</label>
+            <input type="text" id="noticeFileUrl" placeholder="e.g. assets/winter-notice.pdf" />
+          </div>
+          <button type="submit" class="btn-primary">Publish Notice</button>
+        </form>
+        <div id="noticeMsg" style="margin-top: 10px; font-weight: bold;"></div>
+
+        <!-- EXISTING NOTICES LIST -->
+        <h4 style="margin-top: 25px; color: var(--primary);">Active Notices</h4>
+        <ul class="notice-list" id="adminNoticeList" style="margin-top: 10px;">
+          <li>Loading notices...</li>
+        </ul>
+      </div>
+
+      <!-- 2. ADMISSION APPLICATIONS MANAGER -->
+      <div class="card">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+          <h3>🎓 Online Admission Applications</h3>
+          <button onclick="loadAdmissions()" class="btn-primary" style="padding: 6px 14px; font-size: 0.85rem;">Refresh List</button>
+        </div>
+
+        <div style="overflow-x: auto;">
+          <table>
+            <thead>
+              <tr>
+                <th>Reg. ID</th>
+                <th>Student Name</th>
+                <th>Grade</th>
+                <th>Parent Name</th>
+                <th>Phone</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="admissionTableBody">
+              <tr><td colspan="7">Loading applications...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <script src="../javaScript/admin.js"></script>
+</body>
+</html>

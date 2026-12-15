@@ -135,7 +135,7 @@ app.put('/api/admissions/:id', (req, res) => {
 
 // Fallback route for frontend index.html
 app.get('*', (req, res) => {
-  res.sendFile(path.join(__dirname, '../frontend/index.html'));
+  res.sendFile(path.join(__dirname, '../Frontend/index.html'));
 });
 
 // ==========================================
